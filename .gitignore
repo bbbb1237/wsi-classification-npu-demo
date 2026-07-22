@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv/
+
+# 模型权重（太大，不上传）
+*.pth
+*.pt
+*.onnx
+*.om
+
+# 数据集（隐私/太大）
+data/
+dataset/
+*.tiff
+*.svs
+*.ndpi
+
+# 实验输出
+outputs/
+results/
+logs/
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
